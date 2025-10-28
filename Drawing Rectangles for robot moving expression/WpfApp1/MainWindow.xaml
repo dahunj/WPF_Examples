@@ -1,0 +1,26 @@
+﻿<!-- 창 전체 배경을 반투명으로 -->
+<Window x:Class="TranslucentRects.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Translucent Rects" Height="600" Width="900"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="#AA101018"
+        ResizeMode="CanResize"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown">
+
+    <Grid>
+        <!-- 네모들이 움직일 캔버스 -->
+        <Canvas x:Name="Stage" Margin="8"/>
+
+        <!-- 우상단 컨트롤 -->
+        <StackPanel Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Top"
+                    Margin="8"
+                    Opacity="0.8">
+            <Button Content="최소화" Click="Minimize_Click" Padding="8,4" Margin="0,0,6,0"/>
+            <Button Content="닫기" Click="Close_Click" Padding="8,4"/>
+        </StackPanel>
+    </Grid>
+</Window>
